@@ -1,0 +1,14 @@
+# HRYSetup-Mac — paketleme bağımlılıkları (macOS, Apple Silicon)
+# ÜRÜNÜN KENDİ ORTAMINA kurun (.hry bytecode'u o Python sürümüyle derlenir):
+#   <ürün-ortamı-python> -m pip install -r requirements.txt
+
+PySide6>=6.5          # paketleyici grafik arayüzü (GUI)
+cryptography>=42      # .hry AES-256-GCM şifreleme/çözme
+pyinstaller>=6.0      # donmuş .app üreteci
+Pillow>=10            # DMG arka planı (HRY rozeti) üretimi
+setuptools>=68        # anahtar kasası (C uzantısı) derlemesi
+dmgbuild>=1.6         # temalı DMG penceresi (yoksa düz DMG üretilir)
+
+# Ayrıca gerekir: Xcode Komut Satırı Araçları (clang, codesign, hdiutil,
+# notarytool) —  xcode-select --install
+# Seviye 1 şifreleme C derleyicisi gerektirmez.

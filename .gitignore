@@ -1,0 +1,30 @@
+# HRYSetup — paketleme/derleme çıktıları ve geçici dosyalar
+__pycache__/
+*.pyc
+*.pyd
+*.so
+*.dmg
+*.obj
+*.exp
+*.lib
+build/
+dist/
+cikti/
+*.log
+
+# Üretilen anahtar kasası kaynağı (her paketlemede yeniden/rastgele üretilir)
+anahtar_kasa*.c
+
+# .hry örnekleri/ara çıktılar
+*.hry
+
+# Kişisel/yerel yardımcılar (kapalı ürünlere ve yerel yollara özel)
+*_paketle_masaustu.bat
+HRYSetup.exe
+HRYSetup.app/
+
+# Düzenleyici/İşletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
